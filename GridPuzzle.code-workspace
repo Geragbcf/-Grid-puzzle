@@ -1,0 +1,879 @@
+{
+	"folders": [
+		{
+			"name": "GridPuzzle",
+			"path": "."
+		},
+		{
+			"name": "UE5",
+			"path": "/home/german/UnrealEngine"
+		}
+	],
+	"settings": {
+		"typescript.tsc.autoDetect": "off",
+		"npm.autoDetect": "off",
+		"terminal.integrated.env.linux": {
+			"PATH": "/home/german/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64:${env:PATH}",
+			"DOTNET_ROOT": "/home/german/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64",
+			"DOTNET_HOST_PATH": "/home/german/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64/dotnet",
+			"DOTNET_MULTILEVEL_LOOKUP": "0",
+			"DOTNET_ROLL_FORWARD": "LatestMajor"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"ms-vscode.cpptools",
+			"ms-dotnettools.csharp"
+		]
+	},
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "GridPuzzle Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"Linux",
+					"Debug",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"Linux",
+					"Debug",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"GridPuzzle Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"Linux",
+					"Debug",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"Linux",
+					"DebugGame",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"Linux",
+					"DebugGame",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"GridPuzzle Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"Linux",
+					"DebugGame",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"Linux",
+					"Development",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"Linux",
+					"Development",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"GridPuzzle Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"Linux",
+					"Development",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle Linux Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"Linux",
+					"Test",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle Linux Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"Linux",
+					"Test",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"GridPuzzle Linux Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle Linux Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"Linux",
+					"Test",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle Linux Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"Linux",
+					"Shipping",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle Linux Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"Linux",
+					"Shipping",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"GridPuzzle Linux Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle Linux Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"Linux",
+					"Shipping",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle LinuxArm64 Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"LinuxArm64",
+					"Debug",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle LinuxArm64 Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"LinuxArm64",
+					"Debug",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"GridPuzzle LinuxArm64 Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle LinuxArm64 Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"LinuxArm64",
+					"Debug",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle LinuxArm64 DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle LinuxArm64 DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"GridPuzzle LinuxArm64 DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle LinuxArm64 DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle LinuxArm64 Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"LinuxArm64",
+					"Development",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle LinuxArm64 Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"LinuxArm64",
+					"Development",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"GridPuzzle LinuxArm64 Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle LinuxArm64 Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"LinuxArm64",
+					"Development",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle LinuxArm64 Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"LinuxArm64",
+					"Test",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle LinuxArm64 Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"LinuxArm64",
+					"Test",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"GridPuzzle LinuxArm64 Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle LinuxArm64 Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"LinuxArm64",
+					"Test",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle LinuxArm64 Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"LinuxArm64",
+					"Shipping",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle LinuxArm64 Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"LinuxArm64",
+					"Shipping",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"GridPuzzle LinuxArm64 Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzle LinuxArm64 Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzle",
+					"LinuxArm64",
+					"Shipping",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzleEditor Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzleEditor",
+					"Linux",
+					"Debug",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzleEditor Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzleEditor",
+					"Linux",
+					"Debug",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"GridPuzzleEditor Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzleEditor Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzleEditor",
+					"Linux",
+					"Debug",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzleEditor Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzleEditor",
+					"Linux",
+					"DebugGame",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzleEditor Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzleEditor",
+					"Linux",
+					"DebugGame",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"GridPuzzleEditor Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzleEditor Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzleEditor",
+					"Linux",
+					"DebugGame",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzleEditor Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzleEditor",
+					"Linux",
+					"Development",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzleEditor Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzleEditor",
+					"Linux",
+					"Development",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"GridPuzzleEditor Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			},
+			{
+				"label": "GridPuzzleEditor Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"GridPuzzleEditor",
+					"Linux",
+					"Development",
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/home/german/UnrealEngine"
+				}
+			}
+		]
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": [
+			{
+				"name": "Launch GridPuzzle (Debug)",
+				"request": "launch",
+				"program": "/home/german/UnrealProjects/GridPuzzle/Binaries/Linux/UnrealGame-Linux-Debug",
+				"preLaunchTask": "GridPuzzle Linux Debug Build",
+				"args": [
+				],
+				"cwd": "/home/german/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/home/german/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch GridPuzzle (DebugGame)",
+				"request": "launch",
+				"program": "/home/german/UnrealProjects/GridPuzzle/Binaries/Linux/UnrealGame-Linux-DebugGame",
+				"preLaunchTask": "GridPuzzle Linux DebugGame Build",
+				"args": [
+				],
+				"cwd": "/home/german/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/home/german/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch GridPuzzle (Development)",
+				"request": "launch",
+				"program": "/home/german/UnrealProjects/GridPuzzle/Binaries/Linux/UnrealGame",
+				"preLaunchTask": "GridPuzzle Linux Development Build",
+				"args": [
+				],
+				"cwd": "/home/german/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/home/german/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch GridPuzzle (Test)",
+				"request": "launch",
+				"program": "/home/german/UnrealProjects/GridPuzzle/Binaries/Linux/UnrealGame-Linux-Test",
+				"preLaunchTask": "GridPuzzle Linux Test Build",
+				"args": [
+				],
+				"cwd": "/home/german/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/home/german/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch GridPuzzle (Shipping)",
+				"request": "launch",
+				"program": "/home/german/UnrealProjects/GridPuzzle/Binaries/Linux/UnrealGame-Linux-Shipping",
+				"preLaunchTask": "GridPuzzle Linux Shipping Build",
+				"args": [
+				],
+				"cwd": "/home/german/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/home/german/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch GridPuzzleEditor (Debug)",
+				"request": "launch",
+				"program": "/home/german/UnrealEngine/Engine/Binaries/Linux/UnrealEditor-Linux-Debug",
+				"preLaunchTask": "GridPuzzleEditor Linux Debug Build",
+				"args": [
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject"
+				],
+				"cwd": "/home/german/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/home/german/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch GridPuzzleEditor (DebugGame)",
+				"request": "launch",
+				"program": "/home/german/UnrealEngine/Engine/Binaries/Linux/UnrealEditor-Linux-DebugGame",
+				"preLaunchTask": "GridPuzzleEditor Linux DebugGame Build",
+				"args": [
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject"
+				],
+				"cwd": "/home/german/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/home/german/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch GridPuzzleEditor (Development)",
+				"request": "launch",
+				"program": "/home/german/UnrealEngine/Engine/Binaries/Linux/UnrealEditor",
+				"preLaunchTask": "GridPuzzleEditor Linux Development Build",
+				"args": [
+					"/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject"
+				],
+				"cwd": "/home/german/UnrealEngine",
+				"type": "cppdbg",
+				"visualizerFile": "/home/german/UnrealEngine/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Generate Project Files",
+				"type": "coreclr",
+				"request": "launch",
+				"preLaunchTask": "UnrealBuildTool Linux Development Build",
+				"program": "/home/german/UnrealEngine/Engine/Build/BatchFiles/RunUBT.bat",
+				"args": [
+					"-projectfiles",
+					"-vscode",
+					"-project=/home/german/UnrealProjects/GridPuzzle/GridPuzzle.uproject",
+					"-game",
+					"-engine",
+					"-dotnet"
+				],
+				"env": {
+					"PATH": "/home/german/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64:${env:PATH}",
+					"DOTNET_ROOT": "/home/german/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64",
+					"DOTNET_HOST_PATH": "/home/german/UnrealEngine/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64/dotnet",
+					"DOTNET_MULTILEVEL_LOOKUP": "0",
+					"DOTNET_ROLL_FORWARD": "LatestMajor"
+				},
+				"console": "internalConsole",
+				"internalConsoleOptions": "openOnSessionStart",
+				"stopAtEntry": false,
+				"cwd": "/home/german/UnrealEngine"
+			}
+		]
+	}
+}
